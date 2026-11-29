@@ -1,0 +1,5 @@
+# Alte WordPress-Reste (entfernt) dauerhaft auf die Startseite umleiten
+<IfModule mod_alias.c>
+RedirectMatch 301 ^/(layout_type|scope|module_width|author|category)(/.*)?$ /
+RedirectMatch 301 ^/my-go-to-ways-to-get-more-off-the-beaten-track-while-traveling(/.*)?$ /
+</IfModule>
