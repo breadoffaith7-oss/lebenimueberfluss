@@ -203,6 +203,16 @@ h1,h2,h3,h4{ font-family:var(--serif); color:var(--navy); font-weight:700; line-
   *{ animation-duration:.001ms !important; animation-iteration-count:1 !important; transition-duration:.001ms !important; scroll-behavior:auto !important; }
   .reveal{ opacity:1; transform:none; }
 }
+
+/* 60-Tage-Befreiungsgebet Block */
+.series60{ background:linear-gradient(135deg,var(--navy-deep),var(--navy)); color:#fff; padding:56px 0; }
+.series60__box{ max-width:880px; margin:0 auto; text-align:center; border:1px solid rgba(201,162,39,.45); border-radius:24px; padding:44px 28px; background:radial-gradient(circle at 50% 0,rgba(201,162,39,.16),transparent 65%); box-shadow:0 20px 50px rgba(0,0,0,.25); }
+.series60 .eyebrow{ margin-bottom:10px; }
+.series60 h2{ color:#fff; font-size:clamp(1.9rem,4.5vw,3rem); margin:0 0 16px; }
+.series60 h2 span{ color:var(--accent); }
+.series60 p{ margin:0 auto 28px; max-width:660px; font-size:1.1rem; color:rgba(255,255,255,.88); }
+.series60__actions{ display:flex; flex-wrap:wrap; gap:14px; justify-content:center; }
+@media (max-width:600px){ .series60{ padding:36px 0; } .series60__box{ padding:32px 18px; } .series60__actions .btn{ width:100%; justify-content:center; padding:15px 20px; } }
 </style>
 <meta name="google-adsense-account" content="ca-pub-8728630971253829">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8728630971253829" crossorigin="anonymous"></script>
@@ -282,6 +292,22 @@ h1,h2,h3,h4{ font-family:var(--serif); color:var(--navy); font-weight:700; line-
     <div class="layer" style="margin-top:-58px; animation:liu-wave 11s linear infinite;">
       <svg viewBox="0 0 1440 120" preserveAspectRatio="none" style="height:80px;"><path d="M0,55 C240,110 480,5 720,55 C960,105 1200,5 1440,55 L1440,120 L0,120 Z" fill="#fff"></path></svg>
       <svg viewBox="0 0 1440 120" preserveAspectRatio="none" style="height:80px;"><path d="M0,55 C240,110 480,5 720,55 C960,105 1200,5 1440,55 L1440,120 L0,120 Z" fill="#fff"></path></svg>
+    </div>
+  </div>
+</section>
+
+<!-- 60 TAGE BEFREIUNGSGEBET -->
+<section class="series60" id="befreiungsgebet">
+  <div class="container">
+    <div class="series60__box">
+      <span class="eyebrow">Ab 1. Dezember</span>
+      <h2><span>60 Tage</span> Befreiungsgebet</h2>
+      <p>Ab 1. Dezember: jeden Morgen um 4:30 ein Proklamationsgebet und jeden Abend um 18:00 ein gemeinsames Dankgebet – die ersten 15 Tage mit Fasten.</p>
+      <div class="series60__actions">
+        <a href="https://www.youtube.com/playlist?list=PLTtONHtD1uCY" class="btn btn--gold" target="_blank" rel="noopener" data-ripple>Zur Playlist (Deutsch)</a>
+        <a href="https://www.youtube.com/playlist?list=PLKd4U7AB4A2Y" class="btn btn--ghost" target="_blank" rel="noopener" data-ripple>Na hrvatskom (Samo Isus)</a>
+        <a href="https://www.youtube.com/@Leben_im_Ueberfluss" class="btn btn--yt" target="_blank" rel="noopener" data-ripple>YouTube-Kanal</a>
+      </div>
     </div>
   </div>
 </section>
