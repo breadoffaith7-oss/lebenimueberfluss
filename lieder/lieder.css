@@ -1,0 +1,22 @@
+.hero--lied{background:linear-gradient(135deg,#0a1422,#1c2f4d);min-height:0;padding:64px 0 56px}.hero--lied h1{font-size:clamp(2rem,5vw,3.4rem)}
+.hero--lied a{color:inherit}
+.videos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px}
+.videos figure{margin:0}.vid{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#0f1b2d}
+.vid iframe,.vid video{position:absolute;inset:0;width:100%;height:100%;border:0}
+.videos figcaption{margin-top:10px;font-weight:600}
+.dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px;margin:34px 0}
+.dl a{display:block;padding:18px 20px;border:1px solid #e0d8c4;border-radius:14px;background:#fff;color:#0f1b2d;transition:border-color .2s,transform .2s}
+.dl a:hover,.dl a:focus-visible{border-color:#c9a227;transform:translateY(-2px)}
+.dl strong{display:block}.dl strong::before{content:"↓ ";color:#8f7010}.dl span{font-size:.88rem;color:#5c6370}
+.blatt{background:#f7f5f0;border-radius:18px;padding:clamp(20px,4vw,44px)}
+.blatt__kopf{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center}.blatt h2{margin:0}
+.wahl{display:inline-flex;border:1px solid #cfc6ae;border-radius:999px;overflow:hidden;background:#fff}
+.wahl button{font:600 .9rem Inter,Arial,sans-serif;border:0;background:none;color:#0f1b2d;padding:11px 16px;cursor:pointer}
+.wahl button[aria-pressed=true]{background:#0f1b2d;color:#fff}
+.info{color:#5c6370;margin:8px 0 0}
+.text h3{font:700 .95rem Inter,Arial,sans-serif;color:#7a5a00;margin:26px 0 2px}
+.lz{margin:0 0 .25em;line-height:1.35;font-size:1.08rem;color:#1d222b}.lz.ohne{padding-top:.2em}
+.w{display:inline-block;white-space:nowrap;padding-top:1.3em}.s{position:relative;display:inline-block}.s.leer{min-width:2.3em}.s.leer::before{content:"\00a0"}
+.s b{position:absolute;left:0;bottom:1.3em;font-size:.95rem;line-height:1.2;color:#0b4a8f}
+.lz i{color:#5c6370;margin-left:.6em}
+@media(max-width:520px){.wahl{width:100%}.wahl button{flex:1;padding:11px 6px}.lz{font-size:1rem}}
